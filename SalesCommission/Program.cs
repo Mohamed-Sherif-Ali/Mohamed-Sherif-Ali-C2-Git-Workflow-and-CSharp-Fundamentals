@@ -63,6 +63,16 @@ if (isValid)
 
     decimal originalCommission = netSales * commissionRate / 100;
 
+    decimal returnRate = returnedProducts / grossSales * 100;
+    decimal commissionDeduction = 0m;
+
+    if (returnRate > 10)
+    {
+        commissionDeduction = originalCommission * 0.5m;
+    }
+
+    decimal finalCommission = originalCommission - commissionDeduction;
+
     // ========== REPORT ==========
     Console.WriteLine($"Employee Name: {employeeName}");
     Console.WriteLine($"Net Sales: {netSales:N2} EGP");
