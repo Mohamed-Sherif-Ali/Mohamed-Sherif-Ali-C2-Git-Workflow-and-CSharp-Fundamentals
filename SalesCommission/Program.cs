@@ -83,7 +83,7 @@ if (isValid)
 
     if (achievementPercentage >= 150 && returnRate <= 5)
     {
-        performanceBonus = 2_000m;
+        performanceBonus = 3_000m;
     }
 
     decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
